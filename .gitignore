@@ -4,3 +4,6 @@ node_modules/
 .env.*
 dist/
 build/
+frontend/build/
+frontend/node_modules/
+mongo-data/
